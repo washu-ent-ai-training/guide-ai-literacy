@@ -1,4 +1,4 @@
-<p align="center"><sub>Washington University in St. Louis</sub></p>
+<p align="center"><sub>Washington University in St. Louis For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
 
 <h1 align="center">OpenAI Academy at a Glance</h1>
 
@@ -46,4 +46,4 @@ rules at WashU (see [Codex at WashU](https://github.com/washu-ent-ai-training/gu
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by OpenAI.</sub></p>
+Not affiliated with or endorsed by OpenAI. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>

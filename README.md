@@ -43,4 +43,4 @@ Training from a vendor doesn't change which tools are approved for your data. Ch
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by Anthropic or OpenAI. Read-only; issues and pull requests aren't monitored.</sub></p>
+Not affiliated with or endorsed by Anthropic or OpenAI. Read-only. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>

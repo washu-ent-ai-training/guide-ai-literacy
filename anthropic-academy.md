@@ -1,4 +1,4 @@
-<p align="center"><sub>Washington University in St. Louis</sub></p>
+<p align="center"><sub>Washington University in St. Louis For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
 
 <h1 align="center">Anthropic Academy at a Glance</h1>
 
@@ -43,4 +43,4 @@ Taking a course doesn't change which tools are approved for your data. Check
 ---
 
 <p align="center"><sub><b>DRAFT</b> · WashU IT Enterprise AI · Washington University in St. Louis<br>
-Not affiliated with or endorsed by Anthropic.</sub></p>
+Not affiliated with or endorsed by Anthropic. For WashU internal use; see <a href="LICENSE">LICENSE</a>.</sub></p>
