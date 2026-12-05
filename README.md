@@ -23,7 +23,7 @@
 | Handout | What's in it |
 |---|---|
 | [**Anthropic Academy at a Glance**](anthropic-academy.md) | Free Claude courses for everyone, educators and researchers, and developers, from intro to advanced |
-| **OpenAI Academy at a Glance** *(coming soon)* | Until then, browse [OpenAI Academy](https://academy.openai.com/) |
+| [**OpenAI Academy at a Glance**](openai-academy.md) | Free ChatGPT, Codex, and API courses for everyone, educators and researchers, and developers, from intro to advanced |
 
 Each handout fits on one page, so you can print it or share the link.
 
